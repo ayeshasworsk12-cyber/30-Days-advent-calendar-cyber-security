@@ -1,0 +1,8 @@
+Types of Brute-Force Attacks
+1. Simple Brute Force: Tries every possible password combination.
+2. Dictionary Attack: Tries passwords from a prepared wordlist.
+3. Hybrid Attack: Combines dictionary words with numbers or symbols.
+4. Credential Stuffing: Uses leaked username-password combinations on other websites.
+5. Password Spraying: Tries a few common passwords against many accounts.
+6. Reverse Brute Force: Tries one common password against many usernames.
+7. Rainbow Table Attack: Uses precomputed hash tables to identify passwords from their hashes.
