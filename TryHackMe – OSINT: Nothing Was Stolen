@@ -1,0 +1,57 @@
+TryHackMe – OSINT: Nothing Was Stolen
+1. What is OSINT?
+OSINT = Open Source Intelligence
+- Collecting information from publicly available sources.
+- No hacking or password stealing is required.
+- Attackers use it to learn about people and organisations before an attack.
+- Often used to prepare convincing phishing emails.
+2. Key OSINT techniques
+Technique	What it reveals
+Staff pages	Employee names, roles, emails
+robots.txt	Website paths search engines should not index
+PDF metadata	Document author, username, creation date
+Username searching	Other accounts linked to the same username
+3. Important tools and commands
+A. robots.txt
+- Usually located at the website root.
+- Example: http://website.com/robots.txt
+- Disallow: shows paths that search engines are asked not to index.
+- These paths are NOT protected or inaccessible.
+B. ExifTool
+
+Used to extract metadata from files.
+exiftool filename.pdf
+
+
+Important metadata fields:
+- Author → Who created the document.
+- Creator → Software used to create it.
+- Create Date → Document creation date.
+- Title → Document title.
+C. Username investigation
+
+Two useful OSINT tools:
+- Sherlock
+- WhatsMyName
+They search for usernames across multiple websites to identify potentially related accounts.
+4. What we learned practically
+1. Opened the public Gazette website and checked its staff page.
+2. Opened robots.txt and discovered an unlinked /archive/ page.
+3. Downloaded the annual report PDF.
+4. Used ExifTool to extract the author's username: jfrostwood.
+5. Found the matching staff profile: Jamie Frostwood.
+5. Real-world security relevance
+As a QA engineer moving towards security testing, remember these connections:
+Finding	Security risk
+Public employee emails	Targeted phishing
+Exposed website paths	Information disclosure
+PDF metadata	Username leakage
+Reused usernames	Account discovery and profiling
+6. Key takeaways to remember
+- OSINT is the first stage of many security investigations.
+- Public information can become useful intelligence when combined.
+- robots.txt is not a security mechanism.
+- Always check document metadata before publishing files.
+- Avoid exposing employee information unnecessarily.
+- Use OSINT ethically and only within authorised scope.
+Most important concept: An attacker doesn't always need to hack a system. Sometimes publicly available information is enough to understand an organisation and create a convincing attack.
