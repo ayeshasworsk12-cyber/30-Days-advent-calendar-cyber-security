@@ -6,3 +6,10 @@ Types of Brute-Force Attacks
 5. Password Spraying: Tries a few common passwords against many accounts.
 6. Reverse Brute Force: Tries one common password against many usernames.
 7. Rainbow Table Attack: Uses precomputed hash tables to identify passwords from their hashes.
+
+Gobuster
+A tool used to check the website hidden pages it needs website link and list of words
+gobuster dir -u http://10.49.145.250 -w /usr/share/wordlists/dirb/common.txt
+gobuster dir - search for hidden folders and files
+-u http://10.49.145.250 - here's the website to check
+-w /usr/share/wordlists/dirb/common.txt - here's the list of names to try
