@@ -1,0 +1,56 @@
+1. Authentication Bypass
+Getting access to an application without valid login credentials.
+
+Common methods:
+- Default/weak credentials.
+- Logic flaws.
+- Session/token manipulation.
+- SQL Injection.
+2. SQL (Structured Query Language)
+Language used to communicate with databases.
+3. SQL Injection (SQLi)
+Manipulating SQL queries through user input because the application does not handle input securely.
+
+Example:
+' OR 1=1 --
+
+
+Understand each part:
+- ' → Closes the existing string.
+- OR → Adds another condition.
+- 1=1 → Always TRUE (tautology).
+- -- → SQL single-line comment; ignores the remaining query text.
+4. Important SQL Commands
+Command	Purpose
+SELECT	Retrieve data
+INSERT	Add data
+UPDATE	Modify data
+DELETE	Delete data
+WHERE	Filter records
+DROP	Delete a table/database
+CREATE	Create a table/database
+5. SQL Comments
+-- This is a comment
+
+
+The database ignores the comment text.
+6. SQL Injection Defence
+Parameterized Queries (Prepared Statements)
+- Treat user input as data, not executable SQL.
+- Prevent user input from changing the query structure.
+- Primary defence against SQL injection.
+7. Important Security Terms
+Term	Meaning
+Authentication	Who are you?
+Authorisation	What are you allowed to access?
+Authentication Bypass	Getting past login without valid credentials
+Tautology	Condition that is always TRUE
+SQLi	Manipulating database queries
+Prepared Statements	Secure way to handle SQL input
+8. Real-world Security Relevance
+As a QA / Security Tester, check:
+- Whether login forms handle special characters safely.
+- Whether user input changes SQL query structure.
+- Whether unauthorised users can access admin pages.
+- Whether parameterized queries are implemented.
+Most important takeaway: Never directly concatenate untrusted user input into SQL queries. Use parameterized queries.
