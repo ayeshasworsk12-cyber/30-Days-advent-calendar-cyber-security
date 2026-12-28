@@ -1,0 +1,10 @@
+1. IDOR: Insecure Direct Object Reference – accessing another user's data by manipulating an object ID without authorisation.
+2. Parameter: A value in a URL that tells the application what resource to retrieve.
+   account.php?user_id=54
+3. Enumeration: Trying different IDs to discover other users' records.
+4. Authentication: Who are you?
+5. Authorisation: What are you allowed to access?
+6. Base64: Encoding, NOT encryption. Example: 54 = NTQ=.
+7. Random IDs: Make guessing harder but do not fix IDOR.
+8. IDOR Prevention: Implement server-side authorisation checks to verify resource ownership on every request.
+Remember: IDOR happens because the application checks who you are but fails to check whether you're allowed to access the requested resource.
