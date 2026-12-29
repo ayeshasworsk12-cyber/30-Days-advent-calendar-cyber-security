@@ -1,0 +1,20 @@
+- Source = Where the connection starts.
+- Destination = Where the connection goes.
+- Allowed = Firewall permitted the connection.
+- Blocked = Firewall stopped the connection.
+. What is a SOC?
+
+A SOC is a team that monitors an organisation's systems and network to detect and investigate security threats.
+
+Example: A bank's SOC monitors login attempts, suspicious connections and unusual activity.
+
+2. What is SIEM?
+
+SIEM is a tool that collects logs from different devices and applications in one central place.
+
+Example: It collects records from:
+- Computers
+- Firewalls
+- Servers
+- Applications
+It helps security analysts identify suspicious activities.
