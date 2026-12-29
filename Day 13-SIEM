@@ -1,0 +1,50 @@
+What is SIEM?
+SIEM (Security Information and Event Management) is a central platform that collects logs from different devices and applies detection rules to identify suspicious activity.
+2. Important concepts
+- Event: One activity that happened, e.g. someone logged in.
+- Log: A stored record of one or more events.
+- Host sources: Devices themselves, such as laptops, workstations and servers.
+- Network sources: Devices that monitor network traffic, such as firewalls and DNS servers.
+- Log collection (ingestion): Bringing logs from different devices into one SIEM platform.
+- Detection rules: Rules that identify suspicious activities.
+- Alert: A warning generated when a detection rule matches activity.
+- Incident: A confirmed security problem that needs handling.
+
+Heartbeat: A regular signal sent by a device to show it is online and working.
+
+2. Approved destinations: Addresses or domains a device is allowed to communicate with.
+
+3. Unapproved destination: An address that is not included in the approved list. It may indicate suspicious activity.
+
+4. Timeline analysis: Reviewing logs in chronological order to understand what happened.
+
+5. Test account: An account used by administrators for testing and maintenance.
+
+6. Correlation of events: Connecting multiple events to understand whether they are related.
+
+7. Evidence pinning: Saving important timeline records for investigation.
+
+8. Escalation: Sending suspicious activity to the appropriate team for further investigation.
+
+9. Incident vs suspicious activity: Suspicious activity is not automatically a confirmed attack.
+What happened in this task?
+Time	Activity	Finding
+08:11	Controller contacted update server	Normal
+08:12	Test account signed in	Investigation context
+08:13	Controller contacted unknown IP 3 times	Suspicious
+08:14	Controller stopped sending heartbeat	Important evidence
+08:15	SIEM generated an alert	Requires investigation
+Real-world SOC knowledge
+Imagine monitoring a company's server:
+- The server normally communicates with approved IP addresses.
+- Suddenly, it connects to an unknown IP.
+- Shortly afterwards, the server stops responding.
+- A SOC analyst checks logs, correlates events and escalates the alert.
+This is called security event investigation.
+Important takeaway
+A SOC analyst should:
+- Identify unusual activity.
+- Compare it with normal behaviour.
+- Correlate multiple logs.
+- Preserve relevant evidence.
+- Escalate when evidence requires further investigation.
