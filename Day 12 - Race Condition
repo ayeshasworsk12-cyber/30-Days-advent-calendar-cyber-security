@@ -1,0 +1,7 @@
+race condition: multiple requests interact with the same resource before the application finishes updating its state. In a web application, this often involves checking whether an action is allowed, acting, and then recording the state change. Each step may appear correct in isolation, but the timing between them can allow an action that should happen only once to occur multiple times.
+reventing this race condition requires the backend to enforce the token-generation rule safely, even when multiple requests arrive simultaneously.
+Common mitigations include:
+Atomic operations: Handle validation and state changes as a single indivisible operation, preventing other requests from interfering between these steps.
+Database locking: Coordinate concurrent access to prevent multiple requests from processing the same report simultaneously.
+Transactions and uniqueness constraints: Maintain consistent database records and enforce the one-token-per-report rule.
+Idempotency controls: Ensure that repeated requests for the same logical operation do not generate additional tokens.
