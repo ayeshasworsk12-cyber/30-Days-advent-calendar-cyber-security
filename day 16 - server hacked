@@ -1,0 +1,14 @@
+password vs key authentication 
+brute-force attack
+  hydra is a tool attackers used to find the password it automates the combination of digits and chrachters
+  Attach process 
+1 Find SSH	The attacker discovers a server with SSH exposed.
+2. Choose a username	The attacker identifies a possible account to target.
+3. Try passwords	Automated tools test many password combinations.
+4. Find a match	A successful password provides access to the account.
+   cat /var/log/auth.log ->for verfication of logs 
+  $ grep "Failed password" /var/log/auth.log-> search the logs 
+Read authentication logs->sudo cat /var/log/auth.log.1
+Find failed login attempts ->sudo grep "Failed password" /var/log/auth.log.1
+Find successful login attempts -> sudo grep "Accepted password" /var/log/auth.log.1
+Count attempts from each IP -> sudo grep "Failed password" /var/log/auth.log.1 | awk '{print $(NF-3)}' | sort | uniq -c
